@@ -5,6 +5,8 @@ muinther: relationship study between several variables
 
 R package to compute Pearson correlation and mutual information theory outputs for multiple variables association study. Final outputs include a Pearson contingence heatmap, a theory information entropy outputs table and a theory information entropy heatmap.
 
+[pearsontable](https://github.com/edlansiaux/muinther.wiki.git)
+
 A typical call to `pearsontable` to apply the Pearson algorithm to study correlation between several variables (binary and/or quantitative) takes the following form:
 
 ```
@@ -14,6 +16,7 @@ pearsontable(source)
 
 where source represents a  matrix or data frame.
 
+loop
 
 A typical call to `loop` to compute the Shannon theory outputs to study association between several variables (binary and/or quantitative) takes the following form:
 
