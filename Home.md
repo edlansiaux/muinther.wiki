@@ -1,7 +1,7 @@
 muinther: relationship study between several variables
 ==
 
-Authors: Edouard Lansiaux, Jean-Luc Caut, Joachim Forget and Philippe Pierre Pébaÿ
+**Authors**: [Edouard Lansiaux](orcid.org/0000-0002-4342-8707), [Jean-Luc Caut](orcid.org/0000-0001-9020-2367), [Joachim Forget](orcid.org/0000-0002-0171-6436) and [Philippe Pierre Pébaÿ](orcid.org/0000-0002-2311-3775).
 
 R package to compute Pearson correlation and mutual information theory outputs for multiple variables association study. Final outputs include a Pearson contingence heatmap, a theory information entropy outputs table and a theory information entropy heatmap.
 
@@ -54,11 +54,17 @@ Others
 -
 
 **Encoding**: UTF-8
+
 **LazyData**: true
+
 **Roxygen**: list(markdown = TRUE)
+
 **RoxygenNote**: 7.1.1
+
 **Suggests**: knitr
+
 **VignetteBuilder**: knitr
+
 **Imports**: 
 - reticulate,
 - ggplot2,
