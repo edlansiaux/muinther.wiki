@@ -20,6 +20,6 @@ References
 
 Examples
 -
-pearsontable(docs_phenotype_file_1)
+`pearsontable(docs_phenotype_file_1)`
 
 ![](https://zupimages.net/up/21/14/osaf.png)
