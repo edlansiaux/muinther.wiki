@@ -1,13 +1,6 @@
 Loop to computate all entropy metrics outputs
-Loop to computate all entropy metrics outputs
-Loop to computate all entropy metrics outputs
-Loop to computate all entropy metrics outputs
+=
 
-
-
-
-
-#Loop to computate all entropy metrics outputs
 Description
 _
 Table of mutual information theory coefficients for variables association study. Computated outputs gather: X variable name, Y variable name, X information entropy, Y information entropy, Computed marginal EPMF of X, Computed marginal EPMF of Y, Chi2, Chi2 p-value, Information entropy of X, Information entropy of Y, Joint information entropy of X and Y, Conditional information entropy of Y given X, Conditional information entropy of X given Y, Mutual information of X and Y, Normalized mutual information of X and Y.
