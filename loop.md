@@ -26,4 +26,7 @@ Shannon, C. A mathematical theory of communication. Bell Labs Tech. J. 27, 379â€
 
 Examples
 -
-loop('I:/muinther/R/muinther/docs_phenotype_file_1.csv',1,7)
+`loop('I:/muinther/R/muinther/docs_phenotype_file_1.csv',1,8)`
+![](https://zupimages.net/up/21/14/0g40.png)
+
+
