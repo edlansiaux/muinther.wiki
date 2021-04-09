@@ -15,4 +15,5 @@ Arguments
 Examples
 -
 `heatmap2(entropy_outputs)`
+
 ![](https://zupimages.net/up/21/14/34m5.png)
